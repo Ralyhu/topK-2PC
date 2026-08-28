@@ -168,12 +168,12 @@ python code/main.py <dataset> <algorithm> [-k K] [-lambd LAMBDA] [-b B] [-p]
 | `topk_diverse` | **Our method.** Iterative generalized eigensign with diversity regularization. |
 | `topk` | Greedy eigensign without diversity penalty. |
 | `topk_random` | Randomized eigensign rounding. |
-| `topk_scg` | Signed Spectral Clustering for Graphs (SCG) baseline. |
+| `topk_scg` | Spectral Conflicting Group (SCG) detection baseline. |
 | `topk_sponge` | SPONGE spectral clustering baseline. |
-| `topk_bnc` | Balanced Normalized Cut baseline. |
-| `topk_sssnet` | SSSNET graph neural network baseline. |
-| `topk_timbal` | TIMBAL neural baseline. |
-| `topk_neural2pc` | SignedGCN neural baseline. |
+| `topk_bnc` | Balanced Normalized Cut (BNC) baseline. |
+| `topk_sssnet` | SSSNET baseline. |
+| `topk_timbal` | TIMBAL baseline. |
+| `topk_neural2pc` | Neural2PC baseline. |
 
 ### Examples
 
